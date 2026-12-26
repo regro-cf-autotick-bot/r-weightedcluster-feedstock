@@ -3,7 +3,7 @@
 
 package:
   name: r-weightedcluster
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 6a03fbbc090ac92498a410faab1aeb88d686ff7a81dcfdcb97edacda44f393cc
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
